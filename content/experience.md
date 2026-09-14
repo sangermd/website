@@ -68,6 +68,10 @@ sections:
               subtitle: "University of Washington"
               date_start: 2025-01-01
               date_end: ''
+            - title: "University Outreach Coordinator"
+              subtitle: "EERI Student Leadership Committee"
+              date_start: 2026-01-01
+              date_end: ''
             - title: "Journal Peer Reviewer"
               subtitle: "ASCE Journal of Geotechnical and Geoenvironmental Engineering; Earthquake Spectra; DFI Journal"
             - title: "Conference Peer Reviewer"

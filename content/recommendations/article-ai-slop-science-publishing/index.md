@@ -10,7 +10,7 @@ links:
     url: https://www.theatlantic.com/science/2026/01/ai-slop-science-publishing/685704/
 
 image:
-  caption: "Article cover: *Science Is Drowning in AI Slop* by The Atlantic"
+  caption: "Article cover: *Science Is Drowning in AI Slop* from The Atlantic"
   focal_point: Center
   preview_only: false
 ---

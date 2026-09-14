@@ -8,7 +8,9 @@ sections:
       title: ""
       text: |
         ## University of Washington
-
+        - **Grader, ENGR 510: Foundations of Machine Learning** (Fall 2026)  
+          Graded assignments and exams (~50 students).
+        
         - **Teaching Assistant, CEE 415: Machine Learning for Civil Engineers** (Spring 2026)  
           Prepared tutorials and delivered lectures for 2-hr lab sessions each week; graded assignments and exams; held office hours (~20 students).
 
@@ -23,9 +25,6 @@ sections:
 
         - **Graduate Advisor, Seismic Design Competition** (Fall 2023; Spring 2024)  
           Advised an undergraduate team in the EERI Seismic Design Competition (8 students).
-
-        - **Instructor, Seattle Rocks Program** (Spring 2024)  
-          1-hour outreach on Seattle geology for fourth-grade students; talk + hands-on (~100 students).
 
         ## University of Wisconsin–Madison
 

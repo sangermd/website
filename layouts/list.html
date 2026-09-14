@@ -65,9 +65,13 @@
         {{ end }}
       {{ end }}
       {{ if $group_pages }}
+        {{/* Per-group "len" so the citation view can number entries in reverse
+             (newest = highest number) within each subheading, not across the
+             whole page. */}}
+        {{ $group_config := merge $config (dict "len" (len $group_pages)) }}
         <h2 class="w-full text-left mt-10 mb-2 first:mt-0">{{ $group_name }}</h2>
         {{ range $index, $item := $group_pages }}
-          {{ partial "functions/render_view" (dict "page" . "item" . "view" $view "index" $index "config" $config) }}
+          {{ partial "functions/render_view" (dict "page" . "item" . "view" $view "index" $index "config" $group_config) }}
         {{ end }}
       {{ end }}
     {{ end }}

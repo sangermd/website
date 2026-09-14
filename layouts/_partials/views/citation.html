@@ -6,9 +6,16 @@
          her full name, matching the initials style already used for co-authors.
        - Venue (journal/conference) italicized; falls back to event + location for
          Presentations, which have no `publication` field.
-       - Hanging indent after the first line, like a real reference list. */}}
+       - Hanging indent after the first line, like a real reference list.
+       - Numbered in reverse (newest = highest number) within each subheading
+         group / list, using .config.len (set per-group in list.html) and
+         .index (0-based, newest first) to compute the number. */}}
 {{ $item := .item }}
 {{ $has_attachments := partial "functions/has_attachments" $item }}
+
+{{ $total := .config.len | default 0 }}
+{{ $idx := .index | default 0 }}
+{{ $number := sub $total $idx }}
 
 {{/* Resolve the site owner's name -> bold initials form, e.g. "Morgan D. Sanger" -> "M. D. Sanger" */}}
 {{ $self_full := "" }}
@@ -42,7 +49,7 @@
 {{ end }}
 
 <div class="pub-list-item view-citation view-citation-apa" style="margin-bottom: 1.25rem; padding-left: 2rem; text-indent: -2rem; line-height: 1.6;">
-  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <span class="font-semibold">{{ $number }}.</span>
 
   <span class="article-metadata li-cite-author">
     {{ range $i, $a := $authors }}

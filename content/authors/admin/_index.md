@@ -125,6 +125,10 @@ service:
     organization: University of Washington
     date_start: 2025-01-01
     date_end: ''
+  - role: University Outreach Coordinator
+    organization: EERI Student Leadership Committee
+    date_start: 2026-01-01
+    date_end: ''
 
 # Awards.
 #   Add/remove as many awards below as you like.
