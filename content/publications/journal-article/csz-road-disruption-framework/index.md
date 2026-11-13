@@ -4,7 +4,7 @@ authors: ["Morgan D. Sanger", "O. B. Smith", "B. W. Maurer", "L. Wotherspoon", "
 date: 2026-01-01
 publishDate: 2026-01-01
 publication_types: ["Journal Article"]
-publication: "(In Press)"
+publication: "Journal of Infrastructure Systems (In Press)"
 abstract:
 featured: false
 # tags: ["Liquefaction", "Transportation", "Cascadia", "AI/ML"]

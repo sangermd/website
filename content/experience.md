@@ -73,14 +73,22 @@ sections:
               date_start: 2026-01-01
               date_end: ''
             - title: "Journal Peer Reviewer"
-              subtitle: "ASCE Journal of Geotechnical and Geoenvironmental Engineering; Earthquake Spectra; DFI Journal"
+              subtitle: "ASCE Journal of Geotechnical and Geoenvironmental Engineering; Earthquake Spectra; Natural Hazards Review"
             - title: "Conference Peer Reviewer"
-              subtitle: "2025 Geo-Extreme; 2025 NHERI GSC Mini-Conference; 2025 DFI 50th Annual Conference on Deep Foundations; 2025 International Symposium for Geotechnical Safety and Risk; 2025 Geotechnical Frontiers; 2024 NHERI GSC Mini-Conference; 2022 Geo-Congress; 2022 DFI 47th Annual Conference on Deep Foundations"
+              subtitle: "13NCEE; 2025 Geo-Extreme; 2025 NHERI GSC Mini-Conference; 2025 DFI 50th Annual Conference on Deep Foundations; 2025 International Symposium for Geotechnical Safety and Risk; 2025 Geotechnical Frontiers; 2024 NHERI GSC Mini-Conference; 2022 Geo-Congress; 2022 DFI 47th Annual Conference on Deep Foundations"
+            - title: "Innovative Technologies & Tools in Geotechnical Engineering Committee"
+              subtitle: "ASCE"
+              date_start: 2026-01-01
+              date_end: ''
+            - title: "AI and Ethics in the STEM Workforce Panelist"
+              subtitle: "Seattle University"
+              date_start: 2026-01-01
+              date_end: 2026-01-01
             - title: "Graduate School Panel for Undergraduates Moderator"
               subtitle: "University of Washington"
               date_start: 2026-01-01
               date_end: 2026-01-01
-            - title: "AI in the STEM Workforce Panelist"
+            - title: "AI and Ethics in the STEM Workforce Panelist"
               subtitle: "Seattle University"
               date_start: 2025-01-01
               date_end: 2025-01-01

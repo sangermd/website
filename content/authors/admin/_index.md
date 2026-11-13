@@ -129,6 +129,10 @@ service:
     organization: EERI Student Leadership Committee
     date_start: 2026-01-01
     date_end: ''
+  - role: Innovative Technologies & Tools in Geotechnical Engineering Committee
+    organization: ASCE
+    date_start: 2026-01-01
+    date_end: ''
 
 # Awards.
 #   Add/remove as many awards below as you like.

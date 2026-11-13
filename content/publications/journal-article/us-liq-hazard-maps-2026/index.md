@@ -4,7 +4,7 @@ authors: ["Morgan D. Sanger", "V. Zdanovski", "B. W. Maurer"]
 date: 2026-01-01
 publishDate: 2026-01-01
 publication_types: ["Journal Article"]
-publication: "(In Review)"
+publication: "Earthquake Spectra (In Press)"
 abstract:
 featured: false
 # tags: ["Liquefaction", "Hazard Maps", "AI/ML"]

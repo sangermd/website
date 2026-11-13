@@ -4,7 +4,7 @@ authors: ["C. Chen", "L. Espinoza Otalora", "M. Griffith", "A. Hiscock", "S. Hyd
 date: 2026-01-01
 publishDate: 2026-01-01
 publication_types: ["Report"]
-publication: "EERI 2026 Yumare, Venezuela Earthquake Reconnaissance"
+publication: "EERI 2026 Yumare, Venezuela Earthquake Reconnaissance (Version 1)"
 featured: false
 # tags: ["Earthquake Reconnaissance", "Venezuela", "EERI"]
 

@@ -8,7 +8,7 @@ location: "Seattle, Washington"
 # tags: ["Podium", "Liquefaction", "Ground Failure"]
 abstract: ""
 featured: false
-url_slides: ""
+url_slides: https://doi.org/10.13140/RG.2.2.21105.03680/1
 url_video: ""
 url_pdf: ""
 ---

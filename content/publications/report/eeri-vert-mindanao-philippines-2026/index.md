@@ -4,7 +4,7 @@ authors: ["D. Cook", "M. Echeverria", "M. Lochhead", "S. Loos", "A. Makdisi", "S
 date: 2026-01-01
 publishDate: 2026-01-01
 publication_types: ["Report"]
-publication: "EERI 2026 Mindanao, Philippines Earthquake Reconnaissance"
+publication: "EERI 2026 Mindanao, Philippines Earthquake Reconnaissance (Version 1)"
 featured: false
 # tags: ["Earthquake Reconnaissance", "Philippines", "EERI"]
 

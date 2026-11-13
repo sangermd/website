@@ -11,4 +11,8 @@ featured: false
 url_slides: ""
 url_video: ""
 url_pdf: ""
+links:
+  - type: site
+    name: "Abstract"
+    url: "https://seismosoc.secure-platform.com/a/gallery/rounds/47/details/14909"
 ---
