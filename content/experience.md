@@ -64,22 +64,26 @@ sections:
               subtitle: "Next Generation Liquefaction Database"
               date_start: 2026-01-01
               date_end: ''
+            - title: "Seismic Design Competition Host University Co-Chair"
+              subtitle: "EERI Student Leadership Committee"
+              date_start: 2026-01-01
+              date_end: ''
             - title: "Research Computing Club Officer"
               subtitle: "University of Washington"
               date_start: 2025-01-01
               date_end: ''
-            - title: "University Outreach Coordinator"
-              subtitle: "EERI Student Leadership Committee"
-              date_start: 2026-01-01
-              date_end: ''
-            - title: "Journal Peer Reviewer"
-              subtitle: "ASCE Journal of Geotechnical and Geoenvironmental Engineering; Earthquake Spectra; Natural Hazards Review"
-            - title: "Conference Peer Reviewer"
-              subtitle: "13NCEE; 2025 Geo-Extreme; 2025 NHERI GSC Mini-Conference; 2025 DFI 50th Annual Conference on Deep Foundations; 2025 International Symposium for Geotechnical Safety and Risk; 2025 Geotechnical Frontiers; 2024 NHERI GSC Mini-Conference; 2022 Geo-Congress; 2022 DFI 47th Annual Conference on Deep Foundations"
             - title: "Innovative Technologies & Tools in Geotechnical Engineering Committee"
               subtitle: "ASCE"
               date_start: 2026-01-01
               date_end: ''
+            - title: "Women Engineers Rise Mentor"
+              subtitle: "University of Washington"
+              date_start: 2026-01-01
+              date_end: ''
+            - title: "Journal Peer Reviewer"
+              subtitle: "ASCE Journal of Geotechnical and Geoenvironmental Engineering; ASCE Natural Hazards Review; Earthquake Spectra"
+            - title: "Conference Peer Reviewer"
+              subtitle: "13NCEE; 2025 Geo-Extreme; 2025 NHERI GSC Mini-Conference; 2025 DFI 50th Annual Conference on Deep Foundations; 2025 International Symposium for Geotechnical Safety and Risk; 2025 Geotechnical Frontiers; 2024 NHERI GSC Mini-Conference; 2022 Geo-Congress; 2022 DFI 47th Annual Conference on Deep Foundations"
             - title: "AI and Ethics in the STEM Workforce Panelist"
               subtitle: "Seattle University"
               date_start: 2026-01-01

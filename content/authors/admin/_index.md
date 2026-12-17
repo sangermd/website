@@ -121,16 +121,20 @@ service:
     organization: Next Generation Liquefaction Database
     date_start: 2026-01-01
     date_end: ''
+  - role: Seismic Design Competition Host University Co-Chair
+    organization: EERI Student Leadership Committee
+    date_start: 2026-01-01
+    date_end: ''
   - role: Research Computing Club Officer
     organization: University of Washington
     date_start: 2025-01-01
     date_end: ''
-  - role: University Outreach Coordinator
-    organization: EERI Student Leadership Committee
-    date_start: 2026-01-01
-    date_end: ''
   - role: Innovative Technologies & Tools in Geotechnical Engineering Committee
     organization: ASCE
+    date_start: 2026-01-01
+    date_end: ''
+  - role: Women Engineers Rise Mentor
+    organization: University of Washington
     date_start: 2026-01-01
     date_end: ''
 
@@ -139,11 +143,14 @@ service:
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
-  - title: Helene M. Overly Memorial Graduate Scholarship
-    awarder: WTS Puget Sound
-    date: '2026-01-01'
   - title: IDEAAL DR2 Fellow
     awarder: University of Washington Center for Disaster Resilient Communities
+    date: '2026-01-01'
+  - title: USUCGER Student Travel Grant
+    awarder: U.S. Universities Council on Geotechnical Education & Research
+    date: '2026-01-01'
+  - title: Helene M. Overly Memorial Graduate Scholarship
+    awarder: WTS Puget Sound
     date: '2026-01-01'
   - title: Learning from Earthquakes Travel Study
     awarder: Earthquake Engineering Research Institute
